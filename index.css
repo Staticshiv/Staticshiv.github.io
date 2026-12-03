@@ -1,8 +1,19 @@
-*   {
-    padding:0;
-    margin:10;
+.pill-nav-up :hover {
+     background:gray;
+     padding:20px;
+     color:white;
+     display: inline-block;
+    padding: 8px 18px;
+    border-radius: 50px;
+    transition:all 0.2s ease;
     }
-body{
-    background: hwb(0 100% 0%);
-    
+
+.pill-nav-down :hover {
+    background:gray;
+     padding:20px;
+     color:white;
+     display: inline-block;
+    padding: 8px 18px;
+    border-radius: 50px;
+    transition:all 0.2s ease;
     }
