@@ -74,11 +74,8 @@
 }
 
 
-        }
-@media (min-width: 768px) {
- footer {
-          
-            }
+        
+
 .hero-card {
         flex-direction: row;
         justify-content: space-between;
@@ -92,5 +89,3 @@
         width:  min(32vw, 360px);
         flex-shrink: 0;
     }
-
-}
